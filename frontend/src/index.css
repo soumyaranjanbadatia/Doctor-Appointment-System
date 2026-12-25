@@ -1,0 +1,60 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Outfit:wght@100..900&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+
+@import "tailwindcss";
+
+* {
+  font-family: Outfit;
+}
+
+
+/* @media print {
+  @page {
+    size: A4 landscape;
+    margin: 10mm;
+  }
+
+  body * {
+    visibility: hidden !important;
+  }
+
+  #appointment-ticket-print,
+  #appointment-ticket-print * {
+    visibility: visible !important;
+  }
+
+  #appointment-ticket-print {
+    position: absolute !important;
+    left: 0 !important;
+    top: 0 !important;
+    width: 100% !important;
+    margin: 0 !important;
+    border: 1px solid #ccc;
+    overflow: visible !important;
+    print-color-adjust: exact;
+    -webkit-print-color-adjust: exact;
+  }
+} */
+
+
+@theme {
+  --color-primary: #5f6fff;
+  /* or whatever color your tutorial uses */
+}
+
+.active hr {
+  display: block;
+}
+
+::-webkit-scrollbar {
+  @apply hidden
+}
+
+@theme {
+  --grid-template-columns-auto: repeat(auto-fill, minmax(200px, 1fr));
+}
+
+@media(max-width:740px) {
+  .active p {
+    @apply text-white bg-primary;
+  }
+}
